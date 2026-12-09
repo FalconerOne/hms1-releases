@@ -1,17 +1,17 @@
 {
-  "latestVersion": "2.0.4.1",
+  "latestVersion": "2.0.4.2",
   "channel": "stable",
   "releaseDate": "2026-12-09",
-  "downloadUrl": "https://github.com/FalconerOne/hms1-releases/releases/download/v2.0.4.1/HMS1-Update-2.0.4.1.exe",
-  "fallbackUrl": "https://hms1.com.ng/updates/HMS1-Update-2.0.4.1.exe",
-  "sha256": "7e3e044c00e71d875a31bf2597a0736690840a687081f9811846f948d448c04f",
-  "downloadSizeMB": 54.36,
+  "downloadUrl": "https://github.com/FalconerOne/hms1-releases/releases/download/v2.0.4.2/HMS1-Update-2.0.4.2.exe",
+  "fallbackUrl": "https://hms1.com.ng/updates/HMS1-Update-2.0.4.2.exe",
+  "sha256": "5201a992f331167ba5e9353d9e838bae07ffb110466793ba85471565ff0b2c0f",
+  "downloadSizeMB": 54.37,
   "mandatory": false,
   "minSupportedVersion": "2.0.0.0",
   "releaseNotes": [
-    "Granular KPI Drill-Downs across Executive Finance, Active Users, Diagnostics, Billing, Maintenance & Clinician Productivity",
-    "Account-Bound Permanent E-Signature with Live Header Status Chip & Plain-Paper Photo Auto-Cleanup (15 MB)",
-    "CMD Financial Governance Controls (SuperAdmin/Admin OFF default), Accountant Rolling History Window & CMD Private File Archive",
-    "Zero-Setup Backup & Recovery Workspace with Google Drive Desktop Mirror Auto-Detection & Atomic Rollback Safety"
+    "Zero Financial Leakage (Option 2 Operational Swap) across Production Go-Live, System Diagnostics, Top Bar & Dashboard",
+    "Delegated Staff E-Signature Onboarding Desk in Settings -> System Governance & Staff Directory for CMD & SuperAdmin",
+    "Real-Time Live App Activity & Department Workspace Pulse in Active Users Dashboard",
+    "Granular KPI Drill-Downs, Permanent E-Signatures (15 MB Paper-Photo Cleanup), CMD Governance & Backup Workspace"
   ]
 }

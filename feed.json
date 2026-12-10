@@ -1,17 +1,17 @@
 {
-  "latestVersion": "2.0.4.2",
+  "latestVersion": "2.0.4.3",
   "channel": "stable",
-  "releaseDate": "2026-12-09",
-  "downloadUrl": "https://github.com/FalconerOne/hms1-releases/releases/download/v2.0.4.2/HMS1-Update-2.0.4.2.exe",
-  "fallbackUrl": "https://hms1.com.ng/updates/HMS1-Update-2.0.4.2.exe",
-  "sha256": "5201a992f331167ba5e9353d9e838bae07ffb110466793ba85471565ff0b2c0f",
-  "downloadSizeMB": 54.37,
+  "releaseDate": "2026-12-10",
+  "downloadUrl": "https://github.com/FalconerOne/hms1-releases/releases/download/v2.0.4.3/HMS1-Update-2.0.4.3.exe",
+  "fallbackUrl": "https://hms1.com.ng/updates/HMS1-Update-2.0.4.3.exe",
+  "sha256": "500c5de3adf54e61ddae4a173e0df327058ee402e3efc3abc952c4f9075c787c",
+  "downloadSizeMB": 54.76,
   "mandatory": false,
   "minSupportedVersion": "2.0.0.0",
   "releaseNotes": [
-    "Zero Financial Leakage (Option 2 Operational Swap) across Production Go-Live, System Diagnostics, Top Bar & Dashboard",
-    "Delegated Staff E-Signature Onboarding Desk in Settings -> System Governance & Staff Directory for CMD & SuperAdmin",
-    "Real-Time Live App Activity & Department Workspace Pulse in Active Users Dashboard",
-    "Granular KPI Drill-Downs, Permanent E-Signatures (15 MB Paper-Photo Cleanup), CMD Governance & Backup Workspace"
+    "Salary Payment & Multi-Month Arrears Tracker with Partial/Full Tranche Disbursements, Pulsing Executive Signal & Balance-Only Bank CSV",
+    "Dual Tax Governance: Facility-Wide Statutory Tax Toggles (Option A) + Per-Employee Tax & Statutory Exemption (Option B)",
+    "Staff & HR Directory 6-Card Granular KPI Drill-Downs with Clinical-Cadre License Accuracy & HR/Payroll Governance Alignment",
+    "App Interface & A4 Report/Invoice Print Typography (10pt-11pt Default, 6 Offline-Safe Fonts, 5 Bounded Sizes, Anti-Mojibake PDF & 80mm Receipt Immunity)"
   ]
 }

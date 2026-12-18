@@ -1,11 +1,11 @@
 {
-  "latestVersion": "2.0.4.3",
+  "latestVersion": "2.0.4.5",
   "channel": "stable",
-  "releaseDate": "2026-12-10",
-  "downloadUrl": "https://github.com/FalconerOne/hms1-releases/releases/download/v2.0.4.3/HMS1-Update-2.0.4.3.exe",
-  "fallbackUrl": "https://hms1.com.ng/updates/HMS1-Update-2.0.4.3.exe",
-  "sha256": "500c5de3adf54e61ddae4a173e0df327058ee402e3efc3abc952c4f9075c787c",
-  "downloadSizeMB": 54.76,
+  "releaseDate": "2026-12-18",
+  "downloadUrl": "https://github.com/FalconerOne/hms1-releases/releases/download/v2.0.4.5/HMS1-Update-2.0.4.5.exe",
+  "fallbackUrl": "https://hms1.com.ng/updates/HMS1-Update-2.0.4.5.exe",
+  "sha256": "ff89fffba7a9e9732e7a531bb7fb348d5c6fc4f44d60cbb8dc67de33645a297b",
+  "downloadSizeMB": 54.79,
   "mandatory": false,
   "minSupportedVersion": "2.0.0.0",
   "releaseNotes": [
